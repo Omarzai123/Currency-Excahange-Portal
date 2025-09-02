@@ -1,0 +1,130 @@
+/* HistoricalChart.css */
+.historical-chart {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container {
+  position: relative;
+  height: 400px;
+  margin: 20px 0;
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 16px;
+  color: #666;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.error-message {
+  background: #fff3cd;
+  color: #856404;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ffeaa7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.chart-info {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.chart-info p {
+  margin: 0 0 15px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.rate-summary {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.rate-summary span {
+  background: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  border: 1px solid #dee2e6;
+  text-align: center;
+  min-width: 120px;
+}
+
+.rate-summary span:first-child {
+  color: #28a745;
+  border-color: #28a745;
+  background: rgba(40, 167, 69, 0.1);
+}
+
+.rate-summary span:last-child {
+  color: #007bff;
+  border-color: #007bff;
+  background: rgba(0, 123, 255, 0.1);
+}
+
+/* Chart.js Customization */
+.chart-container canvas {
+  border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chart-container {
+    height: 300px;
+    padding: 15px;
+  }
+  
+  .rate-summary {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .rate-summary span {
+    min-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .historical-chart {
+    padding: 20px;
+  }
+  
+  .chart-container {
+    height: 250px;
+    padding: 10px;
+  }
+  
+  .chart-info {
+    padding: 15px;
+  }
+  
+  .rate-summary span {
+    min-width: 120px;
+    font-size: 13px;
+  }
+}

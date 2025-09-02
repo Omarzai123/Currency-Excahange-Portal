@@ -1,0 +1,15 @@
+# Firebase local config
+firebase.json
+.firebaserc
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Optional: coverage reports
+coverage/
+
+# Optional: npm package lock (if you don't want to track)
+# package-lock.json
+# yarn.lock

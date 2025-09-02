@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <circle cx="64" cy="64" r="62" stroke="#0d47a1" stroke-width="4" fill="#ffffff"/>
+  <g fill="#0d47a1">
+    <circle cx="64" cy="34" r="10"/>
+    <circle cx="34" cy="64" r="10"/>
+    <circle cx="94" cy="64" r="10"/>
+    <circle cx="64" cy="94" r="10"/>
+  </g>
+  <g stroke="#0d47a1" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M48 24c10-6 22-6 32 0"/>
+    <path d="M24 48c-6 10-6 22 0 32"/>
+    <path d="M80 104c-10 6-22 6-32 0"/>
+    <path d="M104 80c6-10 6-22 0-32"/>
+  </g>
+  <text x="64" y="120" text-anchor="middle" font-size="10" fill="#0d47a1">O W</text>
+</svg>
+
